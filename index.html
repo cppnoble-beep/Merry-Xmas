@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Christmas gift for you</title>
+<meta name="claude:search" content="An interactive Christmas gift page with a greeting, an envelope holding a love letter, a photo gallery, a music player and a gift box that opens.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Nunito:wght@400;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/extras.css"></head><body class="closed">
+<div id="fx" aria-hidden="true"></div><div class="lights" aria-hidden="true"></div>
+<header class="hero"><div class="tree" aria-hidden="true"><b>★</b><i></i><i></i><i></i><s></s></div>
+<h1 data-t="greeting"></h1><p data-t="subtitle"></p><button id="open">Open Your Christmas Gift</button></header>
+<main>
+<section id="letter"><h2>You have a special letter</h2>
+<button id="env" aria-label="Open the letter"><span class="flap"></span><span class="seal">❤</span><span class="to"></span></button>
+<article id="paper" hidden><p id="dear" class="hand"></p><p id="typed" aria-live="off"></p><p id="sign" class="hand"></p><button id="skip">Show the whole letter</button></article></section>
+<section id="memories"><h2>Our Beautiful Memories</h2><div id="grid"></div></section>
+<section id="gift"><h2>There’s one more surprise waiting for you!</h2>
+<button id="box" aria-label="Open the gift box"><span class="lid">🎀</span><span class="base"></span></button>
+<div id="surprise" hidden><p data-t="surprise"></p><div id="media"></div></div></section>
+<section id="final"><div class="beat" aria-hidden="true">❤</div><h2 data-t="finalHeading"></h2><p data-t="finalMessage"></p>
+<button id="hug">One Last Hug ❤️</button><p id="closing" class="hand" hidden></p></section></main>
+<div id="player" hidden><span id="disc">♪</span><span><b id="song"></b><small id="artist"></small></span><button id="play">Play</button><button id="mute">Mute</button></div>
+<dialog id="light"><img alt=""><p></p><div><button data-d="-1">Previous</button><button data-d="0">Close</button><button data-d="1">Next</button></div></dialog>
+<script src="data/content.js"></script><script src="js/main.js"></script><script src="js/letter.js"></script><script src="js/gallery.js"></script><script src="js/music.js"></script><script src="js/gift.js"></script><script src="js/extras.js"></script>
+</body></html>

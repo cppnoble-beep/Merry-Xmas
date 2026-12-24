@@ -1,0 +1,12 @@
+.hero>*{animation:in 1s both}.hero h1{animation-delay:.2s}.hero p{animation-delay:.4s}.hero button{animation-delay:.6s}
+@keyframes in{from{opacity:0;transform:translateY(20px)}}
+#fx span{position:fixed;top:-5vh;pointer-events:none;z-index:4;animation:fall linear infinite}
+#fx span.up{top:auto;bottom:-5vh;color:var(--pink);animation-name:rise}
+#fx span.pop{top:50%;left:50%;animation:pop 1.8s ease-out forwards}
+@keyframes fall{to{transform:translate(30px,110vh)}}
+@keyframes rise{50%{opacity:.7}to{transform:translateY(-110vh);opacity:0}}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) rotate(360deg);opacity:0}}
+.lights{animation:glow 1.6s ease-in-out infinite alternate}@keyframes glow{to{filter:brightness(.55)}}
+.beat{animation:beat 1.4s infinite}@keyframes beat{15%{transform:scale(1.2)}30%{transform:scale(1)}}
+#disc.on{animation:spin 3s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}#fx{display:none}}
